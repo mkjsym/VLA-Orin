@@ -1,0 +1,10 @@
+mp_vlm_w8a8 | --steps 10 --mp vlm_w8a8 |  | libero_spatial | 0 | 10 | --replan 5
+mp_action_w8a8 | --steps 10 --mp action_w8a8 |  | libero_spatial | 0 | 10 | --replan 5
+mp_action_w8a8_early | --steps 10 --mp action_w8a8_early |  | libero_spatial | 0 | 10 | --replan 5
+mp_action_w8a8_late | --steps 10 --mp action_w8a8_late |  | libero_spatial | 0 | 10 | --replan 5
+mp_vlm_w4a16 | --steps 10 --mp vlm_w4a16 |  | libero_spatial | 0 | 10 | --replan 5
+mp_action_w4a16 | --steps 10 --mp action_w4a16 |  | libero_spatial | 0 | 10 | --replan 5
+mp_kv_int8 | --steps 10 --mp kv_int8 |  | libero_spatial | 0 | 10 | --replan 5
+mp_kv_int4 | --steps 10 --mp kv_int4 |  | libero_spatial | 0 | 10 | --replan 5
+mp_vision_w8a8 | --steps 10 --mp vision_w8a8 |  | libero_spatial | 0 | 10 | --replan 5
+mp_all_w4a16 | --steps 10 --mp all_w4a16 |  | libero_spatial | 0 | 10 | --replan 5

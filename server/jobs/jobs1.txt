@@ -1,0 +1,8 @@
+cl_bf16_s10_r10 | --steps 10 |  | libero_spatial | 0 | 10 | --replan 10
+cl_bf16_s10_reuse2 | --steps 10 |  | libero_spatial | 0 | 10 | --replan 5 --extra {"reuse_every":2}
+cl_bf16_s1 | --steps 1 |  | libero_spatial | 0 | 10 | --replan 5
+cl_bf16_s1_r10 | --steps 1 |  | libero_spatial | 0 | 10 | --replan 10
+cl_int8_s10 | --steps 10 --int8 |  | libero_spatial | 0 | 10 | --replan 5
+l10_bf16_s10 | --steps 10 |  | libero_10 | 0 | 10 | --replan 5
+l10_bf16_s10_r10 | --steps 10 |  | libero_10 | 0 | 10 | --replan 10
+l10_bf16_s1 | --steps 1 |  | libero_10 | 0 | 10 | --replan 5
