@@ -1,0 +1,58 @@
+{
+ "n": 12,
+ "wall_ms": 170.45683733333334,
+ "gpu_busy_ms": 0.004829333333333333,
+ "stage_ms": {
+  "other": 0.004829333333333333
+ },
+ "kernels": {
+  "other": 1.0
+ },
+ "step_ms": {},
+ "op_ms": {
+  "other | ?": 0.005
+ },
+ "io_ms": {
+  "infer": 170.39144,
+  "io:noise_upload": 0.219248,
+  "io:d2d_copy": 0.04936,
+  "io:image_normalize_upload": 1.1653440000000002,
+  "forward": 168.267968
+ },
+ "graph_ms": 168.16974399999998,
+ "api": {
+  "cudaStreamSynchronize_v3020": [
+   6.0,
+   167.199
+  ],
+  "cudaGraphLaunch_v10000": [
+   1.0,
+   1.111
+  ],
+  "cudaMemcpyAsync_v3020": [
+   8.0,
+   0.303
+  ],
+  "cudaLaunchKernel_v7000": [
+   1.0,
+   0.035
+  ]
+ },
+ "memcpy": {
+  "Host-to-Device": [
+   3.0,
+   602752.0,
+   0.029
+  ],
+  "Device-to-Device": [
+   4.0,
+   604032.0,
+   0.0189
+  ],
+  "Device-to-Host": [
+   1.0,
+   1280.0,
+   0.0012
+  ]
+ }
+}

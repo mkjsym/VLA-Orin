@@ -1,0 +1,53 @@
+[
+ {
+  "steps": 10,
+  "prec": "bf16",
+  "torch_alloc_mb": 6481,
+  "torch_peak_infer_mb": 6481,
+  "torch_reserved_mb": 12124,
+  "weights_bf16_mb": 6396,
+  "weights_int8_mb": 0,
+  "pipeline_bufs_mb": 107.9,
+  "kv_mb": 9.35,
+  "kv_tokens": 532,
+  "rss_hwm_mb": [
+   6853,
+   843
+  ],
+  "resize_ms_per_image": 0.76
+ },
+ {
+  "steps": 1,
+  "prec": "bf16",
+  "torch_alloc_mb": 6481,
+  "torch_peak_infer_mb": 6481,
+  "torch_reserved_mb": 12124,
+  "weights_bf16_mb": 6396,
+  "weights_int8_mb": 0,
+  "pipeline_bufs_mb": 88.2,
+  "kv_mb": 9.35,
+  "kv_tokens": 532,
+  "rss_hwm_mb": [
+   6854,
+   791
+  ],
+  "resize_ms_per_image": 0.76
+ },
+ {
+  "steps": 10,
+  "prec": "int8",
+  "torch_alloc_mb": 8679,
+  "torch_peak_infer_mb": 8679,
+  "torch_reserved_mb": 12126,
+  "weights_bf16_mb": 6396,
+  "weights_int8_mb": 2191,
+  "pipeline_bufs_mb": 117.4,
+  "kv_mb": 9.35,
+  "kv_tokens": 532,
+  "rss_hwm_mb": [
+   6847,
+   884
+  ],
+  "resize_ms_per_image": 0.76
+ }
+]

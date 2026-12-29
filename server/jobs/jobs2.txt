@@ -1,0 +1,4 @@
+trace_bf16_s10 | --steps 10 |  | libero_spatial | 10 | 3 | --replan 5 --dump-frames results/frames
+cl_bf16_s8 | --steps 8 |  | libero_spatial | 0 | 10 | --replan 5
+cl_bf16_s5 | --steps 5 |  | libero_spatial | 0 | 10 | --replan 5
+cl_bf16_s3 | --steps 3 |  | libero_spatial | 0 | 10 | --replan 5

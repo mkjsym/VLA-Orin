@@ -1,0 +1,1 @@
+l10_bf16_s1_r10 | --steps 1 |  | libero_10 | 0 | 10 | --replan 10

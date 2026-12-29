@@ -1,0 +1,10 @@
+config.env
+ckpts/
+envs/
+logs/
+__pycache__/
+*.pyc
+*.log
+*.safetensors
+results/frames*/
+smoke_agent.png
